@@ -15,11 +15,14 @@ pip install plato-config
 ## Modules
 
 ### `config.py` — Configuration Loader
-Loads and validates PLATO configuration from files or dictionaries.
+Loads PLATO configuration from a JSON file.
 
-## Testing
+```python
+from plato_config import PlatoConfig
 
-23 tests covering configuration loading, validation, defaults, and access patterns.
+config = PlatoConfig()            # or PlatoConfig("plato.json")
+print(config.agent.name, config.server_port)
+```
 
 ## License
 
